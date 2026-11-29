@@ -1,3 +1,10 @@
+// Tumbleforge — a 2D physics sandbox, built for best-physics-sandbox-game-20261129-0300.
+// This entrypoint hands in the game itself: it copies the game's own static files (game/) and
+// the four real gameplay screenshots (screenshots/) into /output, then writes /output/dossier.json
+// with buildDossier from the vendored make.fun library. The game is an original verlet physics
+// sandbox — build structures and vehicles from parts, press TEST, and watch them hold or break.
+// This header only names the entry; the copy, the caps and the buildDossier call below are
+// unchanged, so the dossier this program writes is the same as before.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
